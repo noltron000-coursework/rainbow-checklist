@@ -1,3 +1,5 @@
+[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
+
 # Rainbow Checklist 🌈
 ***Introductory Python 3 assignment***
 > This project was created at [Make School](https://github.com/MakeSchool), a modern and innovative college for future software engineers.  
